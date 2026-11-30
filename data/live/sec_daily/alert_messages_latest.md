@@ -31,39 +31,6 @@ https://finviz.com/quote.ashx?t=CCG
 
 ---
 
-[ALERT] LAB - STANDARD BIOTOOLS INC.
-
-Insider signal:
-- Insider: CASDIN PRIVATE GROWTH EQUITY FUND GP, LLC; Casdin Capital, LLC; Casdin Eli; Casdin Partners GP, LLC; Casdin Partners Master Fund, L.P.; Casdin Private Growth Equity Fund II GP, LLC; Casdin Private Growth Equity Fund II, L.P.; Casdin Private Growth Equity Fund, L.P.
-- Filed: 2026-11-27 22:40:03
-- Purchase value: $1,985,911
-- Insider VWAP: $0.59
-- Latest price: $0.65
-- Premium to insider VWAP: 10.0%
-
-Why flagged:
-- purchase value >= $1m ($1,985,911)
-- purchase value / ADV60 >= 5% (263.5%)
-- current price within 15% of insider VWAP (10.0%)
-- stock down at least 30% from 52w high (-61.3%)
-
-Context:
-- Purchase / ADV60: 263.5%
-- 52w drawdown: -61.3%
-- Market cap: n/a
-- Purchase / market cap: n/a
-- Score: 8
-
-Caveats:
-- market cap unavailable
-
-Links:
-http://www.openinsider.com/LAB
-https://finance.yahoo.com/quote/LAB
-https://finviz.com/quote.ashx?t=LAB
-
----
-
 [ALERT] API - Agora, Inc.
 
 Insider signal:
