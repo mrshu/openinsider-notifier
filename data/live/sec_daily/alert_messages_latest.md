@@ -1,98 +1,98 @@
-[ALERT] PLBY - Playboy, Inc.
+[ALERT] LAB - STANDARD BIOTOOLS INC.
 
 Insider signal:
-- Insider: Byborg Enterprises S.A.; Docler Holding S.a r.l.; Gattyan Gyorgy; Million S.a r.l.
-- Filed: 2026-12-02 00:15:53
-- Purchase value: $872,901
-- Insider VWAP: $1.34
-- Latest price: $1.33
-- Premium to insider VWAP: -0.5%
+- Insider: CASDIN PRIVATE GROWTH EQUITY FUND GP, LLC; Casdin Capital, LLC; Casdin Eli; Casdin Partners GP, LLC; Casdin Partners Master Fund, L.P.; Casdin Private Growth Equity Fund II GP, LLC; Casdin Private Growth Equity Fund II, L.P.; Casdin Private Growth Equity Fund, L.P.
+- Filed: 2026-12-03 01:47:12
+- Purchase value: $1,327,902
+- Insider VWAP: $22.13
+- Latest price: $20.07
+- Premium to insider VWAP: -9.3%
 
 Why flagged:
-- purchase value >= $100k ($872,901)
-- purchase value / ADV60 >= 5% (73.7%)
-- current price below insider VWAP (-0.5%)
-- stock down at least 30% from 52w high (-50.9%)
+- purchase value >= $1m ($1,327,902)
+- purchase value / ADV60 >= 5% (167.6%)
+- current price below insider VWAP (-9.3%)
+- stock down at least 30% from 52w high (-65.9%)
 - multiple purchase rows in filing (3)
 
 Context:
-- Purchase / ADV60: 73.7%
-- 52w drawdown: -50.9%
+- Purchase / ADV60: 167.6%
+- 52w drawdown: -65.9%
 - Market cap: n/a
 - Purchase / market cap: n/a
-- Score: 8
+- Score: 9
 
 Caveats:
 - market cap unavailable
 
 Links:
-http://www.openinsider.com/PLBY
-https://finance.yahoo.com/quote/PLBY
-https://finviz.com/quote.ashx?t=PLBY
+http://www.openinsider.com/LAB
+https://finance.yahoo.com/quote/LAB
+https://finviz.com/quote.ashx?t=LAB
 
 ---
 
-[ALERT] BBCI - Bradbury Capital Inc.
+[ALERT] ABTC - American Bitcoin Corp.
 
 Insider signal:
-- Insider: LOO SEE YUEN
-- Filed: 2026-12-02 17:28:36
-- Purchase value: $289,550
-- Insider VWAP: $3.41
-- Latest price: $3.34
-- Premium to insider VWAP: -2.0%
+- Insider: Mateen Justin
+- Filed: 2026-12-03 11:30:04
+- Purchase value: $4,038,592
+- Insider VWAP: $5.98
+- Latest price: $5.93
+- Premium to insider VWAP: -0.9%
 
 Why flagged:
-- purchase value >= $100k ($289,550)
-- purchase value / ADV60 >= 5% (14.7%)
-- current price below insider VWAP (-2.0%)
-- stock down at least 30% from 52w high (-69.6%)
+- purchase value >= $2m ($4,038,592)
+- purchase value / ADV60 >= 5% (43.3%)
+- current price below insider VWAP (-0.9%)
+- stock down at least 30% from 52w high (-83.7%)
+
+Context:
+- Purchase / ADV60: 43.3%
+- 52w drawdown: -83.7%
+- Market cap: n/a
+- Purchase / market cap: n/a
+- Score: 9
+
+Caveats:
+- market cap unavailable
+
+Links:
+http://www.openinsider.com/ABTC
+https://finance.yahoo.com/quote/ABTC
+https://finviz.com/quote.ashx?t=ABTC
+
+---
+
+[ALERT] LRN - Stride, Inc.
+
+Insider signal:
+- Insider: Fivespan Partners GP, LLC; Fivespan Partners, LP; Haggart Dylan G.
+- Filed: 2026-12-02 23:41:24
+- Purchase value: $9,707,660
+- Insider VWAP: $77.72
+- Latest price: $79.52
+- Premium to insider VWAP: 2.3%
+
+Why flagged:
+- purchase value >= $2m ($9,707,660)
+- purchase value / ADV60 >= 5% (14.6%)
+- current price within 15% of insider VWAP (2.3%)
+- stock down at least 15% from 52w high (-22.1%)
 - multiple purchase rows in filing (2)
 
 Context:
-- Purchase / ADV60: 14.7%
-- 52w drawdown: -69.6%
+- Purchase / ADV60: 14.6%
+- 52w drawdown: -22.1%
 - Market cap: n/a
 - Purchase / market cap: n/a
-- Score: 8
+- Score: 9
 
 Caveats:
 - market cap unavailable
 
 Links:
-http://www.openinsider.com/BBCI
-https://finance.yahoo.com/quote/BBCI
-https://finviz.com/quote.ashx?t=BBCI
-
----
-
-[WATCH] CADL - Candel Therapeutics, Inc.
-
-Insider signal:
-- Insider: Manning Paul B
-- Filed: 2026-12-02 14:25:13
-- Purchase value: $300,000
-- Insider VWAP: $2.40
-- Latest price: $2.51
-- Premium to insider VWAP: 4.6%
-
-Why flagged:
-- purchase value >= $100k ($300,000)
-- purchase value / ADV60 >= 2% (2.4%)
-- current price within 15% of insider VWAP (4.6%)
-- stock down at least 30% from 52w high (-81.7%)
-
-Context:
-- Purchase / ADV60: 2.4%
-- 52w drawdown: -81.7%
-- Market cap: n/a
-- Purchase / market cap: n/a
-- Score: 6
-
-Caveats:
-- market cap unavailable
-
-Links:
-http://www.openinsider.com/CADL
-https://finance.yahoo.com/quote/CADL
-https://finviz.com/quote.ashx?t=CADL
+http://www.openinsider.com/LRN
+https://finance.yahoo.com/quote/LRN
+https://finviz.com/quote.ashx?t=LRN
