@@ -30,6 +30,11 @@ jobs:
         env:
           ARGENTARIS_MATRIX_PASSWORD: ${{ secrets.ARGENTARIS_MATRIX_PASSWORD }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          # Raw insider alerts are OFF (retired 2026-12-03, no dependable
+          # median alpha). The scan, the forward-return audit and the data
+          # artifacts still run so the curated analysis keeps working.
+          # Set to "1" to re-enable notifications.
+          OPENINSIDER_ALERTS_ENABLED: "0"
         run: |
           notify_arg=""
           if [ -n "${ARGENTARIS_MATRIX_PASSWORD:-}" ]; then

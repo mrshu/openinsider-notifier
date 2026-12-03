@@ -2,8 +2,14 @@ from nio import AsyncClient
 import asyncio
 import os
 
+from alerting_enabled import alerts_enabled
+
 
 async def matrix_send(msg):
+    if not alerts_enabled():
+        print("Alerting disabled (OPENINSIDER_ALERTS_ENABLED not set); skipping Matrix send.")
+        return
+
     client = AsyncClient("https://matrix.org", "@argentaris:matrix.org")
     password = os.environ.get("ARGENTARIS_MATRIX_PASSWORD")
     if not password:

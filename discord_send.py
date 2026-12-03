@@ -4,6 +4,8 @@ import os
 
 import requests
 
+from alerting_enabled import alerts_enabled
+
 
 DISCORD_LIMIT = 2000
 
@@ -24,6 +26,10 @@ def chunk_message(message: str, limit: int = DISCORD_LIMIT) -> list[str]:
 
 
 def discord_send(message: str, webhook_url: str | None = None) -> None:
+    if not alerts_enabled():
+        print("Alerting disabled (OPENINSIDER_ALERTS_ENABLED not set); skipping Discord send.")
+        return
+
     webhook_url = webhook_url or os.environ.get("DISCORD_WEBHOOK_URL")
     if not webhook_url:
         raise RuntimeError("No Discord webhook URL provided")

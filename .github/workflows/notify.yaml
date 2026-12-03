@@ -27,6 +27,10 @@ jobs:
       - name: Run the scraping
         env:
           ARGENTARIS_MATRIX_PASSWORD: ${{ secrets.ARGENTARIS_MATRIX_PASSWORD }}
+          # Raw insider alerts are OFF (retired 2026-12-03, no dependable
+          # median alpha). Scraping and trades.jsonl updates continue so the
+          # curated daily analysis still has data. Set to "1" to re-enable.
+          OPENINSIDER_ALERTS_ENABLED: "0"
         run: uv run python scrape.py
 
       - name: Commit and push if it changed
