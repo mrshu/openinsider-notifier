@@ -1,19 +1,18 @@
 # Daily Insider Signal Digest
 
 - Lookback hours: 96
-- Form 4/4-A filings discovered: 280
-- Raw P/A transactions parsed: 23
-- Alert candidates: 4
-- Watch candidates: 2
+- Form 4/4-A filings discovered: 260
+- Raw P/A transactions parsed: 27
+- Alert candidates: 5
+- Watch candidates: 0
 - Archived candidates: 0
 
 ## Top Candidates
 
 | Tier | Ticker | Company | Score | Value | Value/ADV60 | Premium | Drawdown |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| ALERT | FBDT | First Breach, Inc. | 9 | $2,000,000 | 116.8% | -17.0% | -80.0% |
-| ALERT | API | Agora, Inc. | 8 | $400,024 | 67.3% | -1.3% | -36.7% |
-| ALERT | JBS | JBS N.V. | 7 | $4,746,105 | 4.7% | 2.3% | -25.9% |
-| ALERT | JBS | JBS N.V. | 7 | $4,746,105 | 4.7% | 2.3% | -25.9% |
-| WATCH | ABTC | American Bitcoin Corp. | 6 | $269,082 | 2.8% | -16.2% | -86.2% |
-| WATCH | TEAM | Atlassian Corp | 5 | $1,499,791 | 0.3% | -3.5% | -36.4% |
+| ALERT | LOMA | Loma Negra Compania Industrial Argentina Sociedad Anonima | 9 | $31,441,167 | 747.9% | -100.0% | -27.4% |
+| ALERT | PLBY | Playboy, Inc. | 9 | $1,604,338 | 126.6% | -5.5% | -54.6% |
+| ALERT | XRN | Chiron Real Estate Inc. | 7 | $1,302,225 | 22.5% | -0.3% | -12.8% |
+| ALERT | NTHI | NEONC TECHNOLOGIES HOLDINGS, INC. | 7 | $106,608 | 16.0% | -5.3% | -81.5% |
+| ALERT | FUN | Six Flags Entertainment Corporation/NEW | 7 | $1,841,400 | 4.1% | 1.9% | -51.5% |
