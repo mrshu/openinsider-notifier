@@ -1,6 +1,6 @@
 # Forward Return Audit
 
-Created at: `2026-12-05T04:38:03.089317+00:00`
+Created at: `2026-12-07T04:24:44.299034+00:00`
 
 Returns use free Yahoo adjusted closes and are for monitoring, not production-grade attribution.
 
