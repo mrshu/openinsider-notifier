@@ -1,57 +1,23 @@
-[ALERT] LOMA - Loma Negra Compania Industrial Argentina Sociedad Anonima
+[ALERT] LAB - STANDARD BIOTOOLS INC.
 
 Insider signal:
-- Insider: Mindlin Marcos Marcelo
-- Filed: 2026-12-04 22:21:51
-- Purchase value: $31,441,167
-- Insider VWAP: $90,892
-- Latest price: $9.53
-- Premium to insider VWAP: -100.0%
+- Insider: CASDIN PRIVATE GROWTH EQUITY FUND GP, LLC; Casdin Capital, LLC; Casdin Eli; Casdin Partners GP, LLC; Casdin Partners Master Fund, L.P.; Casdin Private Growth Equity Fund II GP, LLC; Casdin Private Growth Equity Fund II, L.P.; Casdin Private Growth Equity Fund, L.P.
+- Filed: 2026-12-08 01:34:30
+- Purchase value: $1,597,921
+- Insider VWAP: $20.05
+- Latest price: $20.23
+- Premium to insider VWAP: 0.9%
 
 Why flagged:
-- purchase value >= $2m ($31,441,167)
-- purchase value / ADV60 >= 5% (747.9%)
-- current price below insider VWAP (-100.0%)
-- stock down at least 15% from 52w high (-27.4%)
-- multiple purchase rows in filing (2)
-
-Context:
-- Purchase / ADV60: 747.9%
-- 52w drawdown: -27.4%
-- Market cap: n/a
-- Purchase / market cap: n/a
-- Score: 9
-
-Caveats:
-- market cap unavailable
-
-Links:
-http://www.openinsider.com/LOMA
-https://finance.yahoo.com/quote/LOMA
-https://finviz.com/quote.ashx?t=LOMA
-
----
-
-[ALERT] PLBY - Playboy, Inc.
-
-Insider signal:
-- Insider: Byborg Enterprises S.A.; Docler Holding S.a r.l.; Gattyan Gyorgy; Million S.a r.l.
-- Filed: 2026-12-04 22:19:20
-- Purchase value: $1,604,338
-- Insider VWAP: $1.30
-- Latest price: $1.23
-- Premium to insider VWAP: -5.5%
-
-Why flagged:
-- purchase value >= $1m ($1,604,338)
-- purchase value / ADV60 >= 5% (126.6%)
-- current price below insider VWAP (-5.5%)
-- stock down at least 30% from 52w high (-54.6%)
+- purchase value >= $1m ($1,597,921)
+- purchase value / ADV60 >= 5% (180.2%)
+- current price within 15% of insider VWAP (0.9%)
+- stock down at least 30% from 52w high (-65.6%)
 - multiple purchase rows in filing (3)
 
 Context:
-- Purchase / ADV60: 126.6%
-- 52w drawdown: -54.6%
+- Purchase / ADV60: 180.2%
+- 52w drawdown: -65.6%
 - Market cap: n/a
 - Purchase / market cap: n/a
 - Score: 9
@@ -60,105 +26,170 @@ Caveats:
 - market cap unavailable
 
 Links:
-http://www.openinsider.com/PLBY
-https://finance.yahoo.com/quote/PLBY
-https://finviz.com/quote.ashx?t=PLBY
+http://www.openinsider.com/LAB
+https://finance.yahoo.com/quote/LAB
+https://finviz.com/quote.ashx?t=LAB
 
 ---
 
-[ALERT] XRN - Chiron Real Estate Inc.
+[ALERT] ABTC - American Bitcoin Corp.
 
 Insider signal:
-- Insider: Fitzgerald Charles
-- Filed: 2026-12-04 21:40:25
-- Purchase value: $1,302,225
-- Insider VWAP: $32.51
-- Latest price: $32.41
-- Premium to insider VWAP: -0.3%
+- Insider: Mateen Justin
+- Filed: 2026-12-08 02:00:03
+- Purchase value: $2,000,398
+- Insider VWAP: $5.06
+- Latest price: $4.92
+- Premium to insider VWAP: -2.8%
 
 Why flagged:
-- purchase value >= $1m ($1,302,225)
-- purchase value / ADV60 >= 5% (22.5%)
-- current price below insider VWAP (-0.3%)
+- purchase value >= $2m ($2,000,398)
+- purchase value / ADV60 >= 5% (21.0%)
+- current price below insider VWAP (-2.8%)
+- stock down at least 30% from 52w high (-84.0%)
+
+Context:
+- Purchase / ADV60: 21.0%
+- 52w drawdown: -84.0%
+- Market cap: n/a
+- Purchase / market cap: n/a
+- Score: 9
+
+Caveats:
+- market cap unavailable
+
+Links:
+http://www.openinsider.com/ABTC
+https://finance.yahoo.com/quote/ABTC
+https://finviz.com/quote.ashx?t=ABTC
+
+---
+
+[ALERT] API - Agora, Inc.
+
+Insider signal:
+- Insider: Zhao Bin
+- Filed: 2026-12-08 00:20:02
+- Purchase value: $258,614
+- Insider VWAP: $3.34
+- Latest price: $3.30
+- Premium to insider VWAP: -1.4%
+
+Why flagged:
+- purchase value >= $100k ($258,614)
+- purchase value / ADV60 >= 5% (43.4%)
+- current price below insider VWAP (-1.4%)
+- stock down at least 30% from 52w high (-37.4%)
 - multiple purchase rows in filing (2)
 
 Context:
-- Purchase / ADV60: 22.5%
-- 52w drawdown: -12.8%
+- Purchase / ADV60: 43.4%
+- 52w drawdown: -37.4%
 - Market cap: n/a
 - Purchase / market cap: n/a
-- Score: 7
+- Score: 8
 
 Caveats:
 - market cap unavailable
 
 Links:
-http://www.openinsider.com/XRN
-https://finance.yahoo.com/quote/XRN
-https://finviz.com/quote.ashx?t=XRN
+http://www.openinsider.com/API
+https://finance.yahoo.com/quote/API
+https://finviz.com/quote.ashx?t=API
 
 ---
 
-[ALERT] NTHI - NEONC TECHNOLOGIES HOLDINGS, INC.
+[WATCH] GLXY - Galaxy Digital Inc.
 
 Insider signal:
-- Insider: Heshmatpour Amir F
-- Filed: 2026-12-04 23:42:08
-- Purchase value: $106,608
-- Insider VWAP: $2.10
-- Latest price: $1.99
-- Premium to insider VWAP: -5.3%
+- Insider: Galaxy Group Investments LLC; Novogratz Michael
+- Filed: 2026-12-08 00:09:45
+- Purchase value: $2,003,840
+- Insider VWAP: $9.92
+- Latest price: $9.91
+- Premium to insider VWAP: -0.1%
 
 Why flagged:
-- purchase value >= $100k ($106,608)
-- purchase value / ADV60 >= 5% (16.0%)
-- current price below insider VWAP (-5.3%)
-- stock down at least 30% from 52w high (-81.5%)
+- purchase value >= $2m ($2,003,840)
+- current price below insider VWAP (-0.1%)
+- stock down at least 30% from 52w high (-71.1%)
 
 Context:
-- Purchase / ADV60: 16.0%
-- 52w drawdown: -81.5%
+- Purchase / ADV60: 1.5%
+- 52w drawdown: -71.1%
 - Market cap: n/a
 - Purchase / market cap: n/a
-- Score: 7
+- Score: 6
 
 Caveats:
 - market cap unavailable
 
 Links:
-http://www.openinsider.com/NTHI
-https://finance.yahoo.com/quote/NTHI
-https://finviz.com/quote.ashx?t=NTHI
+http://www.openinsider.com/GLXY
+https://finance.yahoo.com/quote/GLXY
+https://finviz.com/quote.ashx?t=GLXY
 
 ---
 
-[ALERT] FUN - Six Flags Entertainment Corporation/NEW
+[WATCH] FSBC - FIVE STAR BANCORP
 
 Insider signal:
-- Insider: JAFFER REHAN
-- Filed: 2026-12-04 22:13:45
-- Purchase value: $1,841,400
-- Insider VWAP: $11.88
-- Latest price: $12.10
-- Premium to insider VWAP: 1.9%
+- Insider: Perry-Smith Robert Truxtun
+- Filed: 2026-12-08 01:36:37
+- Purchase value: $198,450
+- Insider VWAP: $39.69
+- Latest price: $39.51
+- Premium to insider VWAP: -0.5%
 
 Why flagged:
-- purchase value >= $1m ($1,841,400)
-- purchase value / ADV60 >= 2% (4.1%)
-- current price within 15% of insider VWAP (1.9%)
-- stock down at least 30% from 52w high (-51.5%)
+- purchase value >= $100k ($198,450)
+- purchase value / ADV60 >= 2% (2.8%)
+- current price below insider VWAP (-0.5%)
+- stock down at least 15% from 52w high (-19.6%)
 
 Context:
-- Purchase / ADV60: 4.1%
-- 52w drawdown: -51.5%
+- Purchase / ADV60: 2.8%
+- 52w drawdown: -19.6%
 - Market cap: n/a
 - Purchase / market cap: n/a
-- Score: 7
+- Score: 5
 
 Caveats:
 - market cap unavailable
 
 Links:
-http://www.openinsider.com/FUN
-https://finance.yahoo.com/quote/FUN
-https://finviz.com/quote.ashx?t=FUN
+http://www.openinsider.com/FSBC
+https://finance.yahoo.com/quote/FSBC
+https://finviz.com/quote.ashx?t=FSBC
+
+---
+
+[WATCH] BH - Biglari Holdings Inc.
+
+Insider signal:
+- Insider: BIGLARI CAPITAL CORP.; BIGLARI, SARDAR; LION FUND, L.P.
+- Filed: 2026-12-07 23:47:15
+- Purchase value: $667,869
+- Insider VWAP: $1,840
+- Latest price: $405.91
+- Premium to insider VWAP: -77.9%
+
+Why flagged:
+- purchase value >= $100k ($667,869)
+- purchase value / ADV60 >= 2% (2.2%)
+- current price below insider VWAP (-77.9%)
+
+Context:
+- Purchase / ADV60: 2.2%
+- 52w drawdown: -14.9%
+- Market cap: n/a
+- Purchase / market cap: n/a
+- Score: 4
+
+Caveats:
+- market cap unavailable
+
+Links:
+http://www.openinsider.com/BH
+https://finance.yahoo.com/quote/BH
+https://finviz.com/quote.ashx?t=BH

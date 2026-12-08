@@ -1,18 +1,19 @@
 # Daily Insider Signal Digest
 
 - Lookback hours: 96
-- Form 4/4-A filings discovered: 260
-- Raw P/A transactions parsed: 27
-- Alert candidates: 5
-- Watch candidates: 0
+- Form 4/4-A filings discovered: 277
+- Raw P/A transactions parsed: 35
+- Alert candidates: 3
+- Watch candidates: 3
 - Archived candidates: 0
 
 ## Top Candidates
 
 | Tier | Ticker | Company | Score | Value | Value/ADV60 | Premium | Drawdown |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| ALERT | LOMA | Loma Negra Compania Industrial Argentina Sociedad Anonima | 9 | $31,441,167 | 747.9% | -100.0% | -27.4% |
-| ALERT | PLBY | Playboy, Inc. | 9 | $1,604,338 | 126.6% | -5.5% | -54.6% |
-| ALERT | XRN | Chiron Real Estate Inc. | 7 | $1,302,225 | 22.5% | -0.3% | -12.8% |
-| ALERT | NTHI | NEONC TECHNOLOGIES HOLDINGS, INC. | 7 | $106,608 | 16.0% | -5.3% | -81.5% |
-| ALERT | FUN | Six Flags Entertainment Corporation/NEW | 7 | $1,841,400 | 4.1% | 1.9% | -51.5% |
+| ALERT | LAB | STANDARD BIOTOOLS INC. | 9 | $1,597,921 | 180.2% | 0.9% | -65.6% |
+| ALERT | ABTC | American Bitcoin Corp. | 9 | $2,000,398 | 21.0% | -2.8% | -84.0% |
+| ALERT | API | Agora, Inc. | 8 | $258,614 | 43.4% | -1.4% | -37.4% |
+| WATCH | GLXY | Galaxy Digital Inc. | 6 | $2,003,840 | 1.5% | -0.1% | -71.1% |
+| WATCH | FSBC | FIVE STAR BANCORP | 5 | $198,450 | 2.8% | -0.5% | -19.6% |
+| WATCH | BH | Biglari Holdings Inc. | 4 | $667,869 | 2.2% | -77.9% | -14.9% |
