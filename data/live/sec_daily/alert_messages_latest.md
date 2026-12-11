@@ -1,23 +1,23 @@
-[ALERT] BPRE - Bluerock Private Real Estate Fund
+[ALERT] UTI - UNIVERSAL TECHNICAL INSTITUTE INC
 
 Insider signal:
-- Insider: KAMFAR RAMIN
-- Filed: 2026-12-09 23:24:13
-- Purchase value: $3,059,005
-- Insider VWAP: $11.69
-- Latest price: $11.60
-- Premium to insider VWAP: -0.8%
+- Insider: COLISEUM CAPITAL PARTNERS, L.P.; Coliseum Capital Management, LLC; Coliseum Capital, LLC; Gray Adam; Shackelton Christopher S
+- Filed: 2026-12-11 00:18:13
+- Purchase value: $32,518,082
+- Insider VWAP: $21.01
+- Latest price: $21.11
+- Premium to insider VWAP: 0.5%
 
 Why flagged:
-- purchase value >= $2m ($3,059,005)
-- purchase value / ADV60 >= 5% (28.1%)
-- current price below insider VWAP (-0.8%)
-- stock down at least 30% from 52w high (-30.6%)
-- multiple purchase rows in filing (3)
+- purchase value >= $2m ($32,518,082)
+- purchase value / ADV60 >= 5% (101.1%)
+- current price within 15% of insider VWAP (0.5%)
+- stock down at least 30% from 52w high (-58.8%)
+- multiple purchase rows in filing (4)
 
 Context:
-- Purchase / ADV60: 28.1%
-- 52w drawdown: -30.6%
+- Purchase / ADV60: 101.1%
+- 52w drawdown: -58.8%
 - Market cap: n/a
 - Purchase / market cap: n/a
 - Score: 10
@@ -26,66 +26,32 @@ Caveats:
 - market cap unavailable
 
 Links:
-http://www.openinsider.com/BPRE
-https://finance.yahoo.com/quote/BPRE
-https://finviz.com/quote.ashx?t=BPRE
+http://www.openinsider.com/UTI
+https://finance.yahoo.com/quote/UTI
+https://finviz.com/quote.ashx?t=UTI
 
 ---
 
-[ALERT] PLBY - Playboy, Inc.
+[ALERT] LAB - TREELINE BIOSCIENCES, INC.
 
 Insider signal:
-- Insider: Byborg Enterprises S.A.; Docler Holding S.a r.l.; Gattyan Gyorgy; Million S.a r.l.
-- Filed: 2026-12-09 22:48:47
-- Purchase value: $1,705,929
-- Insider VWAP: $1.31
-- Latest price: $1.36
-- Premium to insider VWAP: 3.9%
+- Insider: CASDIN PRIVATE GROWTH EQUITY FUND GP, LLC; Casdin Capital, LLC; Casdin Eli; Casdin Partners GP, LLC; Casdin Partners Master Fund, L.P.; Casdin Private Growth Equity Fund II GP, LLC; Casdin Private Growth Equity Fund II, L.P.; Casdin Private Growth Equity Fund, L.P.
+- Filed: 2026-12-11 02:30:16
+- Purchase value: $829,753
+- Insider VWAP: $23.71
+- Latest price: $19.95
+- Premium to insider VWAP: -15.8%
 
 Why flagged:
-- purchase value >= $1m ($1,705,929)
-- purchase value / ADV60 >= 5% (123.3%)
-- current price within 15% of insider VWAP (3.9%)
-- stock down at least 30% from 52w high (-49.8%)
-- multiple purchase rows in filing (3)
-
-Context:
-- Purchase / ADV60: 123.3%
-- 52w drawdown: -49.8%
-- Market cap: n/a
-- Purchase / market cap: n/a
-- Score: 9
-
-Caveats:
-- market cap unavailable
-
-Links:
-http://www.openinsider.com/PLBY
-https://finance.yahoo.com/quote/PLBY
-https://finviz.com/quote.ashx?t=PLBY
-
----
-
-[ALERT] QTRX - Quanterix Corp
-
-Insider signal:
-- Insider: Flynn Karen
-- Filed: 2026-12-10 01:09:23
-- Purchase value: $272,899
-- Insider VWAP: $2.77
-- Latest price: $2.54
-- Premium to insider VWAP: -8.4%
-
-Why flagged:
-- purchase value >= $100k ($272,899)
-- purchase value / ADV60 >= 5% (13.4%)
-- current price below insider VWAP (-8.4%)
-- stock down at least 30% from 52w high (-68.5%)
+- purchase value >= $100k ($829,753)
+- purchase value / ADV60 >= 5% (109.2%)
+- current price below insider VWAP (-15.8%)
+- stock down at least 30% from 52w high (-66.1%)
 - multiple purchase rows in filing (2)
 
 Context:
-- Purchase / ADV60: 13.4%
-- 52w drawdown: -68.5%
+- Purchase / ADV60: 109.2%
+- 52w drawdown: -66.1%
 - Market cap: n/a
 - Purchase / market cap: n/a
 - Score: 8
@@ -94,9 +60,76 @@ Caveats:
 - market cap unavailable
 
 Links:
-http://www.openinsider.com/QTRX
-https://finance.yahoo.com/quote/QTRX
-https://finviz.com/quote.ashx?t=QTRX
+http://www.openinsider.com/LAB
+https://finance.yahoo.com/quote/LAB
+https://finviz.com/quote.ashx?t=LAB
+
+---
+
+[ALERT] SLRC - SLR Investment Corp.
+
+Insider signal:
+- Insider: GROSS MICHAEL S
+- Filed: 2026-12-10 23:03:57
+- Purchase value: $415,962
+- Insider VWAP: $10.40
+- Latest price: $10.37
+- Premium to insider VWAP: -0.3%
+
+Why flagged:
+- purchase value >= $100k ($415,962)
+- purchase value / ADV60 >= 5% (8.8%)
+- current price below insider VWAP (-0.3%)
+- stock down at least 30% from 52w high (-32.4%)
+- multiple purchase rows in filing (2)
+
+Context:
+- Purchase / ADV60: 8.8%
+- 52w drawdown: -32.4%
+- Market cap: n/a
+- Purchase / market cap: n/a
+- Score: 8
+
+Caveats:
+- market cap unavailable
+
+Links:
+http://www.openinsider.com/SLRC
+https://finance.yahoo.com/quote/SLRC
+https://finviz.com/quote.ashx?t=SLRC
+
+---
+
+[ALERT] SKYD - Skydance Corp
+
+Insider signal:
+- Insider: Cardinale Gerald J.
+- Filed: 2026-12-11 00:26:45
+- Purchase value: $9,838,374
+- Insider VWAP: $6.51
+- Latest price: $6.93
+- Premium to insider VWAP: 6.4%
+
+Why flagged:
+- purchase value >= $2m ($9,838,374)
+- purchase value / ADV60 >= 2% (4.6%)
+- current price within 15% of insider VWAP (6.4%)
+- stock down at least 30% from 52w high (-50.0%)
+
+Context:
+- Purchase / ADV60: 4.6%
+- 52w drawdown: -50.0%
+- Market cap: n/a
+- Purchase / market cap: n/a
+- Score: 8
+
+Caveats:
+- market cap unavailable
+
+Links:
+http://www.openinsider.com/SKYD
+https://finance.yahoo.com/quote/SKYD
+https://finviz.com/quote.ashx?t=SKYD
 
 ---
 
@@ -104,21 +137,21 @@ https://finviz.com/quote.ashx?t=QTRX
 
 Insider signal:
 - Insider: Shen Ziyu
-- Filed: 2026-12-10 11:10:12
-- Purchase value: $413,959
-- Insider VWAP: $0.91
-- Latest price: $0.90
-- Premium to insider VWAP: -1.0%
+- Filed: 2026-12-11 11:34:13
+- Purchase value: $517,872
+- Insider VWAP: $0.96
+- Latest price: $0.96
+- Premium to insider VWAP: -0.2%
 
 Why flagged:
-- purchase value >= $100k ($413,959)
-- purchase value / ADV60 >= 5% (40.5%)
-- current price below insider VWAP (-1.0%)
-- stock down at least 30% from 52w high (-57.1%)
+- purchase value >= $100k ($517,872)
+- purchase value / ADV60 >= 5% (49.2%)
+- current price below insider VWAP (-0.2%)
+- stock down at least 30% from 52w high (-54.4%)
 
 Context:
-- Purchase / ADV60: 40.5%
-- 52w drawdown: -57.1%
+- Purchase / ADV60: 49.2%
+- 52w drawdown: -54.4%
 - Market cap: n/a
 - Purchase / market cap: n/a
 - Score: 7
@@ -133,58 +166,58 @@ https://finviz.com/quote.ashx?t=ECX
 
 ---
 
-[WATCH] REI - RING ENERGY, INC.
+[ALERT] NTHI - NEONC TECHNOLOGIES HOLDINGS, INC.
 
 Insider signal:
-- Insider: Johl Sundip Singh
-- Filed: 2026-12-10 00:19:04
-- Purchase value: $142,241
-- Insider VWAP: $1.01
-- Latest price: $1.01
-- Premium to insider VWAP: 0.5%
+- Insider: Heshmatpour Amir F
+- Filed: 2026-12-11 11:00:12
+- Purchase value: $144,560
+- Insider VWAP: $2.78
+- Latest price: $2.88
+- Premium to insider VWAP: 3.6%
 
 Why flagged:
-- purchase value >= $100k ($142,241)
-- purchase value / ADV60 >= 2% (3.6%)
-- current price within 15% of insider VWAP (0.5%)
-- stock down at least 30% from 52w high (-49.0%)
+- purchase value >= $100k ($144,560)
+- purchase value / ADV60 >= 5% (12.2%)
+- current price within 15% of insider VWAP (3.6%)
+- stock down at least 30% from 52w high (-73.2%)
 
 Context:
-- Purchase / ADV60: 3.6%
-- 52w drawdown: -49.0%
+- Purchase / ADV60: 12.2%
+- 52w drawdown: -73.2%
 - Market cap: n/a
 - Purchase / market cap: n/a
-- Score: 6
+- Score: 7
 
 Caveats:
 - market cap unavailable
 
 Links:
-http://www.openinsider.com/REI
-https://finance.yahoo.com/quote/REI
-https://finviz.com/quote.ashx?t=REI
+http://www.openinsider.com/NTHI
+https://finance.yahoo.com/quote/NTHI
+https://finviz.com/quote.ashx?t=NTHI
 
 ---
 
-[WATCH] PAM - Pampa Energy Inc.
+[WATCH] CAL - CALERES INC
 
 Insider signal:
-- Insider: Mindlin Marcos Marcelo
-- Filed: 2026-12-09 21:49:47
-- Purchase value: $447,492
-- Insider VWAP: $60.48
-- Latest price: $62.35
-- Premium to insider VWAP: 3.1%
+- Insider: Schmidt John W
+- Filed: 2026-12-10 23:10:56
+- Purchase value: $166,190
+- Insider VWAP: $8.79
+- Latest price: $8.48
+- Premium to insider VWAP: -3.6%
 
 Why flagged:
-- purchase value >= $100k ($447,492)
-- purchase value / ADV60 >= 2% (3.0%)
-- current price within 15% of insider VWAP (3.1%)
-- stock down at least 30% from 52w high (-31.4%)
+- purchase value >= $100k ($166,190)
+- purchase value / ADV60 >= 2% (2.6%)
+- current price below insider VWAP (-3.6%)
+- stock down at least 30% from 52w high (-42.4%)
 
 Context:
-- Purchase / ADV60: 3.0%
-- 52w drawdown: -31.4%
+- Purchase / ADV60: 2.6%
+- 52w drawdown: -42.4%
 - Market cap: n/a
 - Purchase / market cap: n/a
 - Score: 6
@@ -193,31 +226,30 @@ Caveats:
 - market cap unavailable
 
 Links:
-http://www.openinsider.com/PAM
-https://finance.yahoo.com/quote/PAM
-https://finviz.com/quote.ashx?t=PAM
+http://www.openinsider.com/CAL
+https://finance.yahoo.com/quote/CAL
+https://finviz.com/quote.ashx?t=CAL
 
 ---
 
-[WATCH] AVTR - Avantor, Inc.
+[WATCH] MELI - MERCADOLIBRE INC
 
 Insider signal:
-- Insider: MEHRA SANJEEV K
-- Filed: 2026-12-09 22:10:20
-- Purchase value: $2,821,594
-- Insider VWAP: $14.11
-- Latest price: $13.71
-- Premium to insider VWAP: -2.8%
+- Insider: Sanders Richard A
+- Filed: 2026-12-10 23:30:34
+- Purchase value: $4,529,582
+- Insider VWAP: $1,437
+- Latest price: $1,420
+- Premium to insider VWAP: -1.2%
 
 Why flagged:
-- purchase value >= $2m ($2,821,594)
-- current price below insider VWAP (-2.8%)
-- stock down at least 15% from 52w high (-20.7%)
-- multiple purchase rows in filing (2)
+- purchase value >= $2m ($4,529,582)
+- current price below insider VWAP (-1.2%)
+- stock down at least 30% from 52w high (-38.1%)
 
 Context:
-- Purchase / ADV60: 2.0%
-- 52w drawdown: -20.7%
+- Purchase / ADV60: 0.4%
+- 52w drawdown: -38.1%
 - Market cap: n/a
 - Purchase / market cap: n/a
 - Score: 6
@@ -226,6 +258,6 @@ Caveats:
 - market cap unavailable
 
 Links:
-http://www.openinsider.com/AVTR
-https://finance.yahoo.com/quote/AVTR
-https://finviz.com/quote.ashx?t=AVTR
+http://www.openinsider.com/MELI
+https://finance.yahoo.com/quote/MELI
+https://finviz.com/quote.ashx?t=MELI
