@@ -1,34 +1,167 @@
-[ALERT] SYM - Symbotic Inc.
+[ALERT] FLG - FLAGSTAR BANK, NATIONAL ASSOCIATION
 
 Insider signal:
-- Insider: PAGLIUCA STEPHEN G
-- Filed: 2026-12-15 02:23:29
-- Purchase value: $3,196,452
-- Insider VWAP: $31.96
-- Latest price: $32.47
-- Premium to insider VWAP: 1.6%
+- Insider: Liberty 77 Capital L.P.; Liberty 77 Capital Partners L.P.; Liberty Capital L.L.C.; Liberty Strategic Capital (CEN) Holdings, LLC; MNUCHIN STEVEN T; STM Partners LLC
+- Filed: 2026-12-16 00:18:28
+- Purchase value: $50,081,935
+- Insider VWAP: $9.19
+- Latest price: $9.11
+- Premium to insider VWAP: -0.9%
 
 Why flagged:
-- purchase value >= $2m ($3,196,452)
-- purchase value / ADV60 >= 2% (4.3%)
-- current price within 15% of insider VWAP (1.6%)
-- stock down at least 30% from 52w high (-55.7%)
-- multiple purchase rows in filing (2)
+- purchase value >= $2m ($50,081,935)
+- purchase value / ADV60 >= 5% (71.5%)
+- current price below insider VWAP (-0.9%)
+- stock down at least 30% from 52w high (-40.6%)
+- multiple purchase rows in filing (3)
 
 Context:
-- Purchase / ADV60: 4.3%
-- 52w drawdown: -55.7%
+- Purchase / ADV60: 71.5%
+- 52w drawdown: -40.6%
 - Market cap: n/a
 - Purchase / market cap: n/a
-- Score: 9
+- Score: 10
 
 Caveats:
 - market cap unavailable
 
 Links:
-http://www.openinsider.com/SYM
-https://finance.yahoo.com/quote/SYM
-https://finviz.com/quote.ashx?t=SYM
+http://www.openinsider.com/FLG
+https://finance.yahoo.com/quote/FLG
+https://finviz.com/quote.ashx?t=FLG
+
+---
+
+[ALERT] ILPT - Industrial Logistics Properties Trust
+
+Insider signal:
+- Insider: PORTNOY ADAM D.
+- Filed: 2026-12-16 00:17:23
+- Purchase value: $887,014
+- Insider VWAP: $5.91
+- Latest price: $6.14
+- Premium to insider VWAP: 3.8%
+
+Why flagged:
+- purchase value >= $100k ($887,014)
+- purchase value / ADV60 >= 5% (31.1%)
+- current price within 15% of insider VWAP (3.8%)
+- stock down at least 30% from 52w high (-32.7%)
+- multiple purchase rows in filing (3)
+
+Context:
+- Purchase / ADV60: 31.1%
+- 52w drawdown: -32.7%
+- Market cap: n/a
+- Purchase / market cap: n/a
+- Score: 8
+
+Caveats:
+- market cap unavailable
+
+Links:
+http://www.openinsider.com/ILPT
+https://finance.yahoo.com/quote/ILPT
+https://finviz.com/quote.ashx?t=ILPT
+
+---
+
+[ALERT] SEVN - Seven Hills Realty Trust
+
+Insider signal:
+- Insider: PORTNOY ADAM D.
+- Filed: 2026-12-16 00:10:21
+- Purchase value: $504,786
+- Insider VWAP: $6.73
+- Latest price: $6.66
+- Premium to insider VWAP: -1.0%
+
+Why flagged:
+- purchase value >= $100k ($504,786)
+- purchase value / ADV60 >= 5% (45.0%)
+- current price below insider VWAP (-1.0%)
+- stock down at least 15% from 52w high (-20.3%)
+- multiple purchase rows in filing (2)
+
+Context:
+- Purchase / ADV60: 45.0%
+- 52w drawdown: -20.3%
+- Market cap: n/a
+- Purchase / market cap: n/a
+- Score: 7
+
+Caveats:
+- market cap unavailable
+
+Links:
+http://www.openinsider.com/SEVN
+https://finance.yahoo.com/quote/SEVN
+https://finviz.com/quote.ashx?t=SEVN
+
+---
+
+[ALERT] ONEW - OneWater Marine Inc.
+
+Insider signal:
+- Insider: Auburn OWMH, LLLP; Austin Singleton Irrevocable Trust, dated December 30, 2015; Philip Singleton Irrevocable Trust, dated December 24, 2015; Singleton Asset Management, LLC; Singleton Michelle; Singleton Philip Austin Jr.
+- Filed: 2026-12-16 01:29:58
+- Purchase value: $206,598
+- Insider VWAP: $8.40
+- Latest price: $7.62
+- Premium to insider VWAP: -9.3%
+
+Why flagged:
+- purchase value >= $100k ($206,598)
+- purchase value / ADV60 >= 5% (16.1%)
+- current price below insider VWAP (-9.3%)
+- stock down at least 30% from 52w high (-47.4%)
+
+Context:
+- Purchase / ADV60: 16.1%
+- 52w drawdown: -47.4%
+- Market cap: n/a
+- Purchase / market cap: n/a
+- Score: 7
+
+Caveats:
+- market cap unavailable
+
+Links:
+http://www.openinsider.com/ONEW
+https://finance.yahoo.com/quote/ONEW
+https://finviz.com/quote.ashx?t=ONEW
+
+---
+
+[ALERT] BH - Biglari Holdings Inc.
+
+Insider signal:
+- Insider: BIGLARI CAPITAL CORP.; BIGLARI, SARDAR; LION FUND, L.P.
+- Filed: 2026-12-15 23:59:29
+- Purchase value: $3,982,000
+- Insider VWAP: $1,991
+- Latest price: $415.54
+- Premium to insider VWAP: -79.1%
+
+Why flagged:
+- purchase value >= $2m ($3,982,000)
+- purchase value / ADV60 >= 5% (14.5%)
+- current price below insider VWAP (-79.1%)
+
+Context:
+- Purchase / ADV60: 14.5%
+- 52w drawdown: -12.9%
+- Market cap: n/a
+- Purchase / market cap: n/a
+- Score: 7
+
+Caveats:
+- market cap unavailable
+
+Links:
+http://www.openinsider.com/BH
+https://finance.yahoo.com/quote/BH
+https://finviz.com/quote.ashx?t=BH
 
 ---
 
@@ -36,20 +169,20 @@ https://finviz.com/quote.ashx?t=SYM
 
 Insider signal:
 - Insider: Frangou Angeliki
-- Filed: 2026-12-15 02:15:03
-- Purchase value: $1,481,286
-- Insider VWAP: $86.72
-- Latest price: $84.74
-- Premium to insider VWAP: -2.3%
+- Filed: 2026-12-16 02:15:04
+- Purchase value: $1,454,069
+- Insider VWAP: $85.12
+- Latest price: $82.15
+- Premium to insider VWAP: -3.5%
 
 Why flagged:
-- purchase value >= $1m ($1,481,286)
-- purchase value / ADV60 >= 5% (10.0%)
-- current price below insider VWAP (-2.3%)
+- purchase value >= $1m ($1,454,069)
+- purchase value / ADV60 >= 5% (9.7%)
+- current price below insider VWAP (-3.5%)
 
 Context:
-- Purchase / ADV60: 10.0%
-- 52w drawdown: -12.2%
+- Purchase / ADV60: 9.7%
+- 52w drawdown: -14.9%
 - Market cap: n/a
 - Purchase / market cap: n/a
 - Score: 6
@@ -61,101 +194,3 @@ Links:
 http://www.openinsider.com/NMM
 https://finance.yahoo.com/quote/NMM
 https://finviz.com/quote.ashx?t=NMM
-
----
-
-[WATCH] CHMG - CHEMUNG FINANCIAL CORP
-
-Insider signal:
-- Insider: STREETER JEFFREY B
-- Filed: 2026-12-15 16:39:13
-- Purchase value: $423,132
-- Insider VWAP: $71.14
-- Latest price: $70.02
-- Premium to insider VWAP: -1.6%
-
-Why flagged:
-- purchase value >= $100k ($423,132)
-- purchase value / ADV60 >= 5% (8.9%)
-- current price below insider VWAP (-1.6%)
-- stock down at least 15% from 52w high (-20.1%)
-
-Context:
-- Purchase / ADV60: 8.9%
-- 52w drawdown: -20.1%
-- Market cap: n/a
-- Purchase / market cap: n/a
-- Score: 6
-
-Caveats:
-- market cap unavailable
-
-Links:
-http://www.openinsider.com/CHMG
-https://finance.yahoo.com/quote/CHMG
-https://finviz.com/quote.ashx?t=CHMG
-
----
-
-[WATCH] EQBK - EQUITY BANCSHARES INC
-
-Insider signal:
-- Insider: Schlehuber Lisa Ann
-- Filed: 2026-12-15 16:00:10
-- Purchase value: $191,400
-- Insider VWAP: $44.00
-- Latest price: $41.96
-- Premium to insider VWAP: -4.6%
-
-Why flagged:
-- purchase value >= $100k ($191,400)
-- purchase value / ADV60 >= 2% (3.2%)
-- current price below insider VWAP (-4.6%)
-- stock down at least 15% from 52w high (-18.5%)
-
-Context:
-- Purchase / ADV60: 3.2%
-- 52w drawdown: -18.5%
-- Market cap: n/a
-- Purchase / market cap: n/a
-- Score: 5
-
-Caveats:
-- market cap unavailable
-
-Links:
-http://www.openinsider.com/EQBK
-https://finance.yahoo.com/quote/EQBK
-https://finviz.com/quote.ashx?t=EQBK
-
----
-
-[WATCH] LMND - Lemonade, Inc.
-
-Insider signal:
-- Insider: Wininger Shai
-- Filed: 2026-12-15 16:22:37
-- Purchase value: $1,010,240
-- Insider VWAP: $36.08
-- Latest price: $37.46
-- Premium to insider VWAP: 3.8%
-
-Why flagged:
-- purchase value >= $1m ($1,010,240)
-- current price within 15% of insider VWAP (3.8%)
-- stock down at least 30% from 52w high (-61.2%)
-
-Context:
-- Purchase / ADV60: 1.8%
-- 52w drawdown: -61.2%
-- Market cap: n/a
-- Purchase / market cap: n/a
-- Score: 5
-
-Caveats:
-- market cap unavailable
-
-Links:
-http://www.openinsider.com/LMND
-https://finance.yahoo.com/quote/LMND
-https://finviz.com/quote.ashx?t=LMND
