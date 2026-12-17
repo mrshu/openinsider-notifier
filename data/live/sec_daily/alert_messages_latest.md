@@ -1,167 +1,99 @@
-[ALERT] FLG - FLAGSTAR BANK, NATIONAL ASSOCIATION
+[ALERT] NKLR - Terra Innovatum Global N.V.
 
 Insider signal:
-- Insider: Liberty 77 Capital L.P.; Liberty 77 Capital Partners L.P.; Liberty Capital L.L.C.; Liberty Strategic Capital (CEN) Holdings, LLC; MNUCHIN STEVEN T; STM Partners LLC
-- Filed: 2026-12-16 00:18:28
-- Purchase value: $50,081,935
-- Insider VWAP: $9.19
-- Latest price: $9.11
-- Premium to insider VWAP: -0.9%
+- Insider: NINENG S.R.L.
+- Filed: 2026-12-16 23:14:51
+- Purchase value: $588,637
+- Insider VWAP: $1.24
+- Latest price: $1.38
+- Premium to insider VWAP: 11.3%
 
 Why flagged:
-- purchase value >= $2m ($50,081,935)
-- purchase value / ADV60 >= 5% (71.5%)
-- current price below insider VWAP (-0.9%)
-- stock down at least 30% from 52w high (-40.6%)
-- multiple purchase rows in filing (3)
+- purchase value >= $100k ($588,637)
+- purchase value / ADV60 >= 5% (60.1%)
+- current price within 15% of insider VWAP (11.3%)
+- stock down at least 30% from 52w high (-82.1%)
 
 Context:
-- Purchase / ADV60: 71.5%
-- 52w drawdown: -40.6%
+- Purchase / ADV60: 60.1%
+- 52w drawdown: -82.1%
 - Market cap: n/a
 - Purchase / market cap: n/a
-- Score: 10
+- Score: 7
 
 Caveats:
 - market cap unavailable
 
 Links:
-http://www.openinsider.com/FLG
-https://finance.yahoo.com/quote/FLG
-https://finviz.com/quote.ashx?t=FLG
+http://www.openinsider.com/NKLR
+https://finance.yahoo.com/quote/NKLR
+https://finviz.com/quote.ashx?t=NKLR
 
 ---
 
-[ALERT] ILPT - Industrial Logistics Properties Trust
+[ALERT] NREF - NexPoint Real Estate Finance, Inc.
 
 Insider signal:
-- Insider: PORTNOY ADAM D.
-- Filed: 2026-12-16 00:17:23
-- Purchase value: $887,014
-- Insider VWAP: $5.91
-- Latest price: $6.14
-- Premium to insider VWAP: 3.8%
+- Insider: McGraner Matt
+- Filed: 2026-12-17 00:18:18
+- Purchase value: $112,375
+- Insider VWAP: $8.99
+- Latest price: $9.09
+- Premium to insider VWAP: 1.1%
 
 Why flagged:
-- purchase value >= $100k ($887,014)
-- purchase value / ADV60 >= 5% (31.1%)
-- current price within 15% of insider VWAP (3.8%)
-- stock down at least 30% from 52w high (-32.7%)
-- multiple purchase rows in filing (3)
+- purchase value >= $100k ($112,375)
+- purchase value / ADV60 >= 5% (10.0%)
+- current price within 15% of insider VWAP (1.1%)
+- stock down at least 30% from 52w high (-45.9%)
 
 Context:
-- Purchase / ADV60: 31.1%
-- 52w drawdown: -32.7%
+- Purchase / ADV60: 10.0%
+- 52w drawdown: -45.9%
 - Market cap: n/a
 - Purchase / market cap: n/a
-- Score: 8
+- Score: 7
 
 Caveats:
 - market cap unavailable
 
 Links:
-http://www.openinsider.com/ILPT
-https://finance.yahoo.com/quote/ILPT
-https://finviz.com/quote.ashx?t=ILPT
+http://www.openinsider.com/NREF
+https://finance.yahoo.com/quote/NREF
+https://finviz.com/quote.ashx?t=NREF
 
 ---
 
-[ALERT] SEVN - Seven Hills Realty Trust
+[WATCH] LOGC - ContextLogic Holdings Inc.
 
 Insider signal:
-- Insider: PORTNOY ADAM D.
-- Filed: 2026-12-16 00:10:21
-- Purchase value: $504,786
-- Insider VWAP: $6.73
-- Latest price: $6.66
-- Premium to insider VWAP: -1.0%
+- Insider: LEVY PAUL S
+- Filed: 2026-12-16 23:51:41
+- Purchase value: $874,162
+- Insider VWAP: $14.75
+- Latest price: $15.15
+- Premium to insider VWAP: 2.7%
 
 Why flagged:
-- purchase value >= $100k ($504,786)
-- purchase value / ADV60 >= 5% (45.0%)
-- current price below insider VWAP (-1.0%)
-- stock down at least 15% from 52w high (-20.3%)
+- purchase value >= $100k ($874,162)
+- purchase value / ADV60 >= 5% (52.9%)
+- current price within 15% of insider VWAP (2.7%)
 - multiple purchase rows in filing (2)
 
 Context:
-- Purchase / ADV60: 45.0%
-- 52w drawdown: -20.3%
+- Purchase / ADV60: 52.9%
+- 52w drawdown: -2.0%
 - Market cap: n/a
 - Purchase / market cap: n/a
-- Score: 7
+- Score: 6
 
 Caveats:
 - market cap unavailable
 
 Links:
-http://www.openinsider.com/SEVN
-https://finance.yahoo.com/quote/SEVN
-https://finviz.com/quote.ashx?t=SEVN
-
----
-
-[ALERT] ONEW - OneWater Marine Inc.
-
-Insider signal:
-- Insider: Auburn OWMH, LLLP; Austin Singleton Irrevocable Trust, dated December 30, 2015; Philip Singleton Irrevocable Trust, dated December 24, 2015; Singleton Asset Management, LLC; Singleton Michelle; Singleton Philip Austin Jr.
-- Filed: 2026-12-16 01:29:58
-- Purchase value: $206,598
-- Insider VWAP: $8.40
-- Latest price: $7.62
-- Premium to insider VWAP: -9.3%
-
-Why flagged:
-- purchase value >= $100k ($206,598)
-- purchase value / ADV60 >= 5% (16.1%)
-- current price below insider VWAP (-9.3%)
-- stock down at least 30% from 52w high (-47.4%)
-
-Context:
-- Purchase / ADV60: 16.1%
-- 52w drawdown: -47.4%
-- Market cap: n/a
-- Purchase / market cap: n/a
-- Score: 7
-
-Caveats:
-- market cap unavailable
-
-Links:
-http://www.openinsider.com/ONEW
-https://finance.yahoo.com/quote/ONEW
-https://finviz.com/quote.ashx?t=ONEW
-
----
-
-[ALERT] BH - Biglari Holdings Inc.
-
-Insider signal:
-- Insider: BIGLARI CAPITAL CORP.; BIGLARI, SARDAR; LION FUND, L.P.
-- Filed: 2026-12-15 23:59:29
-- Purchase value: $3,982,000
-- Insider VWAP: $1,991
-- Latest price: $415.54
-- Premium to insider VWAP: -79.1%
-
-Why flagged:
-- purchase value >= $2m ($3,982,000)
-- purchase value / ADV60 >= 5% (14.5%)
-- current price below insider VWAP (-79.1%)
-
-Context:
-- Purchase / ADV60: 14.5%
-- 52w drawdown: -12.9%
-- Market cap: n/a
-- Purchase / market cap: n/a
-- Score: 7
-
-Caveats:
-- market cap unavailable
-
-Links:
-http://www.openinsider.com/BH
-https://finance.yahoo.com/quote/BH
-https://finviz.com/quote.ashx?t=BH
+http://www.openinsider.com/LOGC
+https://finance.yahoo.com/quote/LOGC
+https://finviz.com/quote.ashx?t=LOGC
 
 ---
 
@@ -169,20 +101,20 @@ https://finviz.com/quote.ashx?t=BH
 
 Insider signal:
 - Insider: Frangou Angeliki
-- Filed: 2026-12-16 02:15:04
-- Purchase value: $1,454,069
-- Insider VWAP: $85.12
-- Latest price: $82.15
-- Premium to insider VWAP: -3.5%
+- Filed: 2026-12-17 02:15:03
+- Purchase value: $1,157,199
+- Insider VWAP: $83.44
+- Latest price: $88.44
+- Premium to insider VWAP: 6.0%
 
 Why flagged:
-- purchase value >= $1m ($1,454,069)
-- purchase value / ADV60 >= 5% (9.7%)
-- current price below insider VWAP (-3.5%)
+- purchase value >= $1m ($1,157,199)
+- purchase value / ADV60 >= 5% (7.8%)
+- current price within 15% of insider VWAP (6.0%)
 
 Context:
-- Purchase / ADV60: 9.7%
-- 52w drawdown: -14.9%
+- Purchase / ADV60: 7.8%
+- 52w drawdown: -8.4%
 - Market cap: n/a
 - Purchase / market cap: n/a
 - Score: 6
@@ -194,3 +126,35 @@ Links:
 http://www.openinsider.com/NMM
 https://finance.yahoo.com/quote/NMM
 https://finviz.com/quote.ashx?t=NMM
+
+---
+
+[WATCH] INFU - InfuSystem Holdings, Inc
+
+Insider signal:
+- Insider: HUSS BEVERLY A
+- Filed: 2026-12-16 23:31:23
+- Purchase value: $210,482
+- Insider VWAP: $14.32
+- Latest price: $14.36
+- Premium to insider VWAP: 0.3%
+
+Why flagged:
+- purchase value >= $100k ($210,482)
+- purchase value / ADV60 >= 5% (10.4%)
+- current price within 15% of insider VWAP (0.3%)
+
+Context:
+- Purchase / ADV60: 10.4%
+- 52w drawdown: -6.0%
+- Market cap: n/a
+- Purchase / market cap: n/a
+- Score: 5
+
+Caveats:
+- market cap unavailable
+
+Links:
+http://www.openinsider.com/INFU
+https://finance.yahoo.com/quote/INFU
+https://finviz.com/quote.ashx?t=INFU
