@@ -1,6 +1,6 @@
 # Forward Return Audit
 
-Created at: `2026-12-17T03:26:20.569409+00:00`
+Created at: `2026-12-18T02:35:52.070652+00:00`
 
 Returns use free Yahoo adjusted closes and are for monitoring, not production-grade attribution.
 
@@ -55,6 +55,7 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | BPRE | ALERT | 9 | $12.20 | 1.5% | n/a | n/a | n/a |
 | ABTC | ALERT | 9 | $5.01 | n/a | n/a | n/a | n/a |
 | MX | ALERT | 9 | $2.96 | -20.9% | n/a | n/a | n/a |
+| BPRE | ALERT | 9 | n/a | n/a | n/a | n/a | n/a |
 | BPRE | ALERT | 9 | $12.08 | 0.9% | n/a | n/a | n/a |
 | AUGO | ALERT | 9 | $78.20 | -0.8% | -10.0% | n/a | n/a |
 | BPRE | ALERT | 9 | $12.30 | 0.8% | n/a | n/a | n/a |
@@ -198,6 +199,7 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | SEVN | ALERT | 7 | $6.59 | n/a | n/a | n/a | n/a |
 | FLSC | ALERT | 7 | $10.49 | 0.4% | n/a | n/a | n/a |
 | ECX | ALERT | 7 | $0.96 | n/a | n/a | n/a | n/a |
+| TMCR | ALERT | 7 | n/a | n/a | n/a | n/a | n/a |
 | NPB | ALERT | 7 | $16.86 | -9.9% | -6.0% | n/a | n/a |
 | DTI | ALERT | 7 | $1.48 | 18.4% | n/a | n/a | n/a |
 | SCQCU | ALERT | 7 | $9.99 | 6.1% | n/a | n/a | n/a |
@@ -341,8 +343,8 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | FRPH | WATCH | 6 | $22.12 | 2.2% | -8.2% | n/a | n/a |
 | VRA | WATCH | 6 | $3.77 | -1.1% | 6.0% | 55.0% | n/a |
 | ANIK | WATCH | 6 | $12.45 | 12.0% | 28.1% | 63.8% | n/a |
-| THM | WATCH | 6 | $2.60 | -19.1% | n/a | n/a | n/a |
-| NMM | WATCH | 6 | n/a | n/a | n/a | n/a | n/a |
+| THM | WATCH | 6 | $2.60 | -19.1% | -44.8% | n/a | n/a |
+| NMM | WATCH | 6 | $90.70 | n/a | n/a | n/a | n/a |
 | ARTV | WATCH | 6 | $10.53 | 9.3% | -45.1% | n/a | n/a |
 | KURA | WATCH | 6 | $12.40 | -11.8% | -35.6% | n/a | n/a |
 | HBCP | WATCH | 6 | $60.54 | n/a | n/a | n/a | n/a |
@@ -374,7 +376,7 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | ABTC | WATCH | 6 | $5.01 | n/a | n/a | n/a | n/a |
 | CTEV | WATCH | 6 | $26.82 | -15.2% | n/a | n/a | n/a |
 | ANGX | WATCH | 6 | $4.37 | 27.4% | 2.0% | n/a | n/a |
-| ECC | WATCH | 6 | $2.27 | n/a | n/a | n/a | n/a |
+| ECC | WATCH | 6 | $2.27 | 18.3% | n/a | n/a | n/a |
 | ANGX | WATCH | 6 | $4.71 | 14.9% | -0.7% | n/a | n/a |
 | CAL | WATCH | 6 | $8.48 | n/a | n/a | n/a | n/a |
 | HPP | WATCH | 6 | $13.35 | -9.4% | -27.4% | n/a | n/a |
@@ -427,6 +429,7 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | LILA | WATCH | 5 | $8.55 | 5.9% | 22.4% | n/a | n/a |
 | BCML | WATCH | 5 | $29.88 | -1.3% | 4.2% | n/a | n/a |
 | RTSN | WATCH | 5 | $11.63 | 8.0% | n/a | n/a | n/a |
+| NMM | WATCH | 5 | n/a | n/a | n/a | n/a | n/a |
 | XRN | WATCH | 5 | $36.36 | 0.2% | -25.1% | n/a | n/a |
 | IMMR | WATCH | 5 | $7.07 | 1.0% | n/a | n/a | n/a |
 | SLRC | WATCH | 5 | $11.73 | -7.6% | -6.4% | n/a | n/a |
