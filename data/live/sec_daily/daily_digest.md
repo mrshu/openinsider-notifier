@@ -1,8 +1,8 @@
 # Daily Insider Signal Digest
 
 - Lookback hours: 96
-- Form 4/4-A filings discovered: 246
-- Raw P/A transactions parsed: 32
+- Form 4/4-A filings discovered: 244
+- Raw P/A transactions parsed: 56
 - Alert candidates: 2
 - Watch candidates: 1
 - Archived candidates: 0
@@ -11,6 +11,6 @@
 
 | Tier | Ticker | Company | Score | Value | Value/ADV60 | Premium | Drawdown |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| ALERT | BPRE | Bluerock Private Real Estate Fund | 9 | $3,787,772 | 34.9% | -0.9% | -29.7% |
-| ALERT | TMCR | Metals Royalty Co Inc. | 7 | $136,015 | 38.4% | -27.0% | -87.5% |
-| WATCH | NMM | Navios Maritime Partners L.P. | 5 | $905,609 | 6.1% | 7.0% | -6.0% |
+| ALERT | ANGX | Angel Studios, Inc. | 9 | $2,673,754 | 29.2% | 5.0% | -17.7% |
+| ALERT | FSCO | FS Credit Opportunities Corp. | 7 | $729,119 | 12.7% | 0.7% | -20.3% |
+| WATCH | ELUT | ELUTIA INC. | 6 | $321,000 | 154.3% | -4.7% | -16.4% |
