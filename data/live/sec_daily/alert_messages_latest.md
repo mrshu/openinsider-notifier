@@ -1,37 +1,3 @@
-[ALERT] ANGX - Angel Studios, Inc.
-
-Insider signal:
-- Insider: Sarowitz Steven I
-- Filed: 2026-12-18 22:46:18
-- Purchase value: $2,673,754
-- Insider VWAP: $4.29
-- Latest price: $4.51
-- Premium to insider VWAP: 5.0%
-
-Why flagged:
-- purchase value >= $2m ($2,673,754)
-- purchase value / ADV60 >= 5% (29.2%)
-- current price within 15% of insider VWAP (5.0%)
-- stock down at least 15% from 52w high (-17.7%)
-- multiple purchase rows in filing (2)
-
-Context:
-- Purchase / ADV60: 29.2%
-- 52w drawdown: -17.7%
-- Market cap: n/a
-- Purchase / market cap: n/a
-- Score: 9
-
-Caveats:
-- market cap unavailable
-
-Links:
-http://www.openinsider.com/ANGX
-https://finance.yahoo.com/quote/ANGX
-https://finviz.com/quote.ashx?t=ANGX
-
----
-
 [ALERT] FSCO - FS Credit Opportunities Corp.
 
 Insider signal:
@@ -73,18 +39,18 @@ Insider signal:
 - Filed: 2026-12-18 22:00:47
 - Purchase value: $321,000
 - Insider VWAP: $1.07
-- Latest price: $1.02
-- Premium to insider VWAP: -4.7%
+- Latest price: $1.03
+- Premium to insider VWAP: -3.7%
 
 Why flagged:
 - purchase value >= $100k ($321,000)
-- purchase value / ADV60 >= 5% (154.3%)
-- current price below insider VWAP (-4.7%)
-- stock down at least 15% from 52w high (-16.4%)
+- purchase value / ADV60 >= 5% (154.9%)
+- current price below insider VWAP (-3.7%)
+- stock down at least 15% from 52w high (-15.6%)
 
 Context:
-- Purchase / ADV60: 154.3%
-- 52w drawdown: -16.4%
+- Purchase / ADV60: 154.9%
+- 52w drawdown: -15.6%
 - Market cap: n/a
 - Purchase / market cap: n/a
 - Score: 6
@@ -96,3 +62,35 @@ Links:
 http://www.openinsider.com/ELUT
 https://finance.yahoo.com/quote/ELUT
 https://finviz.com/quote.ashx?t=ELUT
+
+---
+
+[WATCH] ANGX - Angel Studios, Inc.
+
+Insider signal:
+- Insider: Sarowitz Steven I
+- Filed: 2026-12-18 22:46:18
+- Purchase value: $1,745,593
+- Insider VWAP: $4.43
+- Latest price: $4.69
+- Premium to insider VWAP: 5.9%
+
+Why flagged:
+- purchase value >= $1m ($1,745,593)
+- purchase value / ADV60 >= 5% (18.8%)
+- current price within 15% of insider VWAP (5.9%)
+
+Context:
+- Purchase / ADV60: 18.8%
+- 52w drawdown: -14.4%
+- Market cap: n/a
+- Purchase / market cap: n/a
+- Score: 6
+
+Caveats:
+- market cap unavailable
+
+Links:
+http://www.openinsider.com/ANGX
+https://finance.yahoo.com/quote/ANGX
+https://finviz.com/quote.ashx?t=ANGX
