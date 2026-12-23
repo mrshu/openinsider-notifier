@@ -1,6 +1,6 @@
 # Forward Return Audit
 
-Created at: `2026-12-22T04:04:15.401114+00:00`
+Created at: `2026-12-23T03:31:10.254870+00:00`
 
 Returns use free Yahoo adjusted closes and are for monitoring, not production-grade attribution.
 
@@ -49,6 +49,9 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | LAB | ALERT | 9 | $21.68 | n/a | n/a | n/a | n/a |
 | PLBY | ALERT | 9 | $1.15 | n/a | n/a | n/a | n/a |
 | LAB | ALERT | 9 | $21.68 | n/a | n/a | n/a | n/a |
+| CMCT | ALERT | 9 | n/a | n/a | n/a | n/a | n/a |
+| CMCT | ALERT | 9 | n/a | n/a | n/a | n/a | n/a |
+| CMCT | ALERT | 9 | n/a | n/a | n/a | n/a | n/a |
 | PLBY | ALERT | 9 | $1.23 | n/a | n/a | n/a | n/a |
 | PLBY | ALERT | 9 | $1.36 | n/a | n/a | n/a | n/a |
 | FBDT | ALERT | 9 | $0.83 | n/a | n/a | n/a | n/a |
@@ -146,6 +149,7 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | BH | ALERT | 8 | $385.85 | n/a | n/a | n/a | n/a |
 | LRN | ALERT | 8 | $75.72 | 13.4% | n/a | n/a | n/a |
 | ET | ALERT | 8 | $19.23 | n/a | n/a | n/a | n/a |
+| NAT | ALERT | 8 | n/a | n/a | n/a | n/a | n/a |
 | INR | ALERT | 8 | $13.03 | 11.1% | n/a | n/a | n/a |
 | CX | ALERT | 8 | $9.68 | 5.7% | n/a | n/a | n/a |
 | SLRC | ALERT | 8 | $10.07 | n/a | n/a | n/a | n/a |
@@ -170,6 +174,7 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | ASPE | ALERT | 7 | $12.76 | 22.8% | n/a | n/a | n/a |
 | ASPE | ALERT | 7 | $12.76 | 22.8% | n/a | n/a | n/a |
 | CLPR | ALERT | 7 | $3.15 | 5.5% | 4.8% | n/a | n/a |
+| JUSH | ALERT | 7 | n/a | n/a | n/a | n/a | n/a |
 | GWRS | ALERT | 7 | $8.76 | -6.3% | -20.9% | n/a | n/a |
 | ONMD | ALERT | 7 | $6.25 | 10.7% | -28.3% | n/a | n/a |
 | LOGC | ALERT | 7 | $8.55 | 5.4% | 32.5% | 53.6% | n/a |
@@ -473,6 +478,7 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | CVS | WATCH | 5 | $83.85 | 1.8% | n/a | n/a | n/a |
 | TEAM | WATCH | 5 | $152.29 | -10.6% | n/a | n/a | n/a |
 | CVNA | WATCH | 5 | $63.72 | 22.8% | n/a | n/a | n/a |
+| TEAM | WATCH | 5 | n/a | n/a | n/a | n/a | n/a |
 | ADBE | WATCH | 5 | $202.73 | 15.9% | 12.4% | n/a | n/a |
 | INTC | WATCH | 5 | $102.50 | -3.2% | -38.1% | n/a | n/a |
 | BSM | WATCH | 4 | $13.47 | -5.9% | n/a | n/a | n/a |
@@ -491,6 +497,7 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | STRZ | WATCH | 4 | $21.93 | 27.4% | 10.5% | 18.1% | n/a |
 | FCBM | WATCH | 4 | $12.58 | 1.0% | -2.8% | -1.6% | n/a |
 | CRESY | WATCH | 4 | $10.44 | -3.9% | -3.9% | -10.2% | n/a |
+| PSUS | WATCH | 4 | n/a | n/a | n/a | n/a | n/a |
 | RTSN | WATCH | 4 | $11.63 | 8.0% | n/a | n/a | n/a |
 | XRN | WATCH | 4 | $32.88 | 9.9% | 1.8% | -20.4% | n/a |
 | SSMR | WATCH | 4 | $14.79 | -16.4% | 15.5% | -0.0% | n/a |
