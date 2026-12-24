@@ -1,20 +1,19 @@
 # Daily Insider Signal Digest
 
 - Lookback hours: 96
-- Form 4/4-A filings discovered: 229
-- Raw P/A transactions parsed: 37
-- Alert candidates: 5
-- Watch candidates: 2
+- Form 4/4-A filings discovered: 245
+- Raw P/A transactions parsed: 80
+- Alert candidates: 6
+- Watch candidates: 0
 - Archived candidates: 0
 
 ## Top Candidates
 
 | Tier | Ticker | Company | Score | Value | Value/ADV60 | Premium | Drawdown |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| ALERT | CMCT | Creative Media & Community Trust Corp | 9 | $2,533,601 | 131.1% | 4.6% | -98.6% |
-| ALERT | CMCT | Creative Media & Community Trust Corp | 9 | $2,533,601 | 131.1% | 4.6% | -98.6% |
-| ALERT | CMCT | Creative Media & Community Trust Corp | 9 | $2,533,601 | 131.1% | 4.6% | -98.6% |
-| ALERT | NAT | NORDIC AMERICAN TANKERS Ltd | 8 | $3,490,000 | 9.9% | -1.6% | -18.2% |
-| ALERT | JUSH | Jushi Holdings Inc. | 7 | $175,708 | 145.9% | -1.2% | -61.2% |
-| WATCH | TEAM | Atlassian Corp | 5 | $1,101,074 | 0.2% | -0.2% | -43.1% |
-| WATCH | PSUS | Pershing Square USA, Ltd. | 4 | $500,016 | 3.2% | -0.2% | -14.5% |
+| ALERT | PRLD | Prelude Therapeutics Inc | 10 | $8,000,000 | 441.3% | 10.7% | -33.2% |
+| ALERT | PRLD | Prelude Therapeutics Inc | 10 | $8,000,000 | 441.3% | 10.7% | -33.2% |
+| ALERT | BPRE | Bluerock Private Real Estate Fund | 10 | $2,482,806 | 22.7% | -0.9% | -30.8% |
+| ALERT | APEI | AMERICAN PUBLIC EDUCATION INC | 9 | $3,103,421 | 27.4% | 13.9% | -23.1% |
+| ALERT | JUSH | Jushi Holdings Inc. | 7 | $123,000 | 98.5% | -3.6% | -64.2% |
+| ALERT | DKI | DarkIris Inc. | 7 | $504,000 | 8.3% | -29.6% | -99.7% |
