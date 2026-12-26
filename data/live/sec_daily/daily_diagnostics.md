@@ -1,6 +1,6 @@
 # Daily SEC Insider Signal Scan
 
-Created at: `2026-12-25T03:17:29.546102+00:00`
+Created at: `2026-12-26T03:14:23.755054+00:00`
 - Lookback hours: 96
 - Form 4/4-A filings discovered: 245
 - Raw P/A transactions parsed: 80
