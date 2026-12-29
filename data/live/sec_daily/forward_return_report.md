@@ -1,6 +1,6 @@
 # Forward Return Audit
 
-Created at: `2026-12-28T03:01:13.461806+00:00`
+Created at: `2026-12-29T04:50:47.850145+00:00`
 
 Returns use free Yahoo adjusted closes and are for monitoring, not production-grade attribution.
 
@@ -15,6 +15,7 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | ALKT | ALERT | 10 | $16.61 | -9.9% | 19.6% | -18.7% | n/a |
 | ALKT | ALERT | 10 | $16.61 | -9.9% | 19.6% | -18.7% | n/a |
 | ARTV | ALERT | 10 | $8.91 | 1.1% | 12.1% | -42.2% | n/a |
+| UTI | ALERT | 10 | $27.00 | n/a | n/a | n/a | n/a |
 | GLIBK | ALERT | 10 | $25.36 | 1.3% | 10.1% | n/a | n/a |
 | FLG | ALERT | 10 | $9.14 | n/a | n/a | n/a | n/a |
 | ANAB | ALERT | 10 | $47.06 | 3.1% | n/a | n/a | n/a |
@@ -50,7 +51,7 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | ANVS | ALERT | 9 | $0.84 | 122.2% | n/a | n/a | n/a |
 | CBIO | ALERT | 9 | $15.05 | 11.4% | -21.4% | n/a | n/a |
 | LAB | ALERT | 9 | $21.68 | n/a | n/a | n/a | n/a |
-| PLBY | ALERT | 9 | $1.15 | n/a | n/a | n/a | n/a |
+| PLBY | ALERT | 9 | $1.15 | -45.6% | n/a | n/a | n/a |
 | LAB | ALERT | 9 | $21.68 | n/a | n/a | n/a | n/a |
 | CMCT | ALERT | 9 | $6.83 | n/a | n/a | n/a | n/a |
 | CMCT | ALERT | 9 | $6.83 | n/a | n/a | n/a | n/a |
@@ -65,7 +66,7 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | ABTC | ALERT | 9 | $5.01 | n/a | n/a | n/a | n/a |
 | MX | ALERT | 9 | $2.96 | -20.9% | n/a | n/a | n/a |
 | BPRE | ALERT | 9 | $11.46 | n/a | n/a | n/a | n/a |
-| BPRE | ALERT | 9 | $12.08 | 0.9% | n/a | n/a | n/a |
+| BPRE | ALERT | 9 | $12.08 | 0.9% | 0.4% | n/a | n/a |
 | AUGO | ALERT | 9 | $78.20 | -0.8% | -10.0% | n/a | n/a |
 | BPRE | ALERT | 9 | $12.30 | 0.8% | n/a | n/a | n/a |
 | BPRE | ALERT | 9 | $12.02 | 5.2% | n/a | n/a | n/a |
@@ -78,7 +79,7 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | BPRE | ALERT | 9 | $11.84 | 5.3% | n/a | n/a | n/a |
 | BPRE | ALERT | 9 | $12.15 | 1.5% | n/a | n/a | n/a |
 | ABTC | ALERT | 9 | $4.94 | n/a | n/a | n/a | n/a |
-| BPRE | ALERT | 9 | $12.08 | 0.9% | n/a | n/a | n/a |
+| BPRE | ALERT | 9 | $12.08 | 0.9% | 0.4% | n/a | n/a |
 | BLND | ALERT | 9 | $1.47 | 14.2% | -3.2% | -35.8% | n/a |
 | LRN | ALERT | 9 | $79.52 | n/a | n/a | n/a | n/a |
 | BRSP | ALERT | 9 | $3.41 | -7.6% | n/a | n/a | n/a |
@@ -91,13 +92,13 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | COAG | ALERT | 9 | $25.01 | 0.7% | 80.6% | 61.6% | n/a |
 | KURA | ALERT | 9 | $7.49 | -2.7% | n/a | n/a | n/a |
 | ZBIO | ALERT | 9 | $17.55 | -1.5% | 79.6% | 47.1% | n/a |
-| SKYD | ALERT | 9 | $7.06 | n/a | n/a | n/a | n/a |
+| SKYD | ALERT | 9 | $7.02 | n/a | n/a | n/a | n/a |
 | SYM | ALERT | 9 | $31.94 | n/a | n/a | n/a | n/a |
 | STWD | ALERT | 9 | $11.75 | -0.5% | n/a | n/a | n/a |
 | ARTV | ALERT | 8 | $10.50 | -18.6% | 8.1% | -61.7% | n/a |
 | GDTC | ALERT | 8 | $0.90 | 7.8% | -1.0% | n/a | n/a |
 | GWRS | ALERT | 8 | $8.76 | -6.3% | -20.9% | n/a | n/a |
-| CCG | ALERT | 8 | $11.20 | n/a | n/a | n/a | n/a |
+| CCG | ALERT | 8 | $11.20 | -24.5% | n/a | n/a | n/a |
 | TORO | ALERT | 8 | $6.09 | -19.9% | -20.8% | -45.3% | n/a |
 | BBTX | ALERT | 8 | $16.00 | 24.7% | n/a | n/a | n/a |
 | TXO | ALERT | 8 | $12.97 | -9.4% | 9.5% | 1.2% | n/a |
@@ -124,7 +125,7 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | API | ALERT | 8 | $3.32 | n/a | n/a | n/a | n/a |
 | API | ALERT | 8 | $3.26 | n/a | n/a | n/a | n/a |
 | BGDE | ALERT | 8 | $6.57 | -9.0% | -56.0% | n/a | n/a |
-| API | ALERT | 8 | $3.33 | n/a | n/a | n/a | n/a |
+| API | ALERT | 8 | $3.33 | 20.0% | n/a | n/a | n/a |
 | FBIO | ALERT | 8 | $1.77 | 4.3% | n/a | n/a | n/a |
 | BOT | ALERT | 8 | $31.59 | -2.6% | -18.7% | n/a | n/a |
 | NPB | ALERT | 8 | $15.76 | -0.1% | n/a | n/a | n/a |
@@ -133,7 +134,8 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | REF | ALERT | 8 | $14.08 | 47.7% | n/a | n/a | n/a |
 | ILPT | ALERT | 8 | $5.89 | n/a | n/a | n/a | n/a |
 | MSM | ALERT | 8 | $117.50 | -1.2% | n/a | n/a | n/a |
-| TMS | ALERT | 8 | $3.97 | n/a | n/a | n/a | n/a |
+| TMS | ALERT | 8 | $3.97 | -28.9% | n/a | n/a | n/a |
+| GEMI | ALERT | 8 | $1.34 | n/a | n/a | n/a | n/a |
 | GBFH | ALERT | 8 | $20.39 | -0.4% | -23.9% | n/a | n/a |
 | PBLS | ALERT | 8 | $30.81 | 25.3% | -15.3% | n/a | n/a |
 | KOD | ALERT | 8 | $94.80 | 5.5% | n/a | n/a | n/a |
@@ -162,11 +164,13 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | FBK | ALERT | 8 | $51.90 | 9.2% | n/a | n/a | n/a |
 | LPCN | ALERT | 8 | $1.48 | 0.4% | n/a | n/a | n/a |
 | UTI | ALERT | 8 | $26.13 | n/a | n/a | n/a | n/a |
-| SKYD | ALERT | 8 | $7.06 | n/a | n/a | n/a | n/a |
-| PLTR | ALERT | 8 | $163.59 | n/a | n/a | n/a | n/a |
+| SKYD | ALERT | 8 | $7.02 | n/a | n/a | n/a | n/a |
+| PLTR | ALERT | 8 | $163.59 | 23.0% | n/a | n/a | n/a |
 | VFLEX | ALERT | 7 | $26.66 | -2.2% | -1.3% | n/a | n/a |
 | KNOP | ALERT | 7 | $10.19 | 1.3% | 7.9% | -3.3% | n/a |
+| nan | ALERT | 7 | n/a | n/a | n/a | n/a | n/a |
 | XBP | ALERT | 7 | $3.18 | -11.8% | -12.0% | n/a | n/a |
+| nan | ALERT | 7 | n/a | n/a | n/a | n/a | n/a |
 | FUND | ALERT | 7 | $8.81 | 6.4% | n/a | n/a | n/a |
 | XBIT | ALERT | 7 | $1.99 | 2.7% | n/a | n/a | n/a |
 | HWH | ALERT | 7 | n/a | n/a | n/a | n/a | n/a |
@@ -200,6 +204,7 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | ODTX | ALERT | 7 | $17.90 | -6.0% | 18.9% | 4.5% | n/a |
 | NKLR | ALERT | 7 | $1.38 | n/a | n/a | n/a | n/a |
 | JTTT | ALERT | 7 | $11.10 | -1.5% | -0.4% | n/a | n/a |
+| CLDI | ALERT | 7 | n/a | n/a | n/a | n/a | n/a |
 | GLOO | ALERT | 7 | $2.95 | 15.6% | 26.7% | n/a | n/a |
 | BLNE | ALERT | 7 | $1.00 | -15.2% | -60.2% | n/a | n/a |
 | VIDA | ALERT | 7 | $2.29 | 82.7% | 0.5% | -71.7% | n/a |
@@ -207,7 +212,7 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | ECX | ALERT | 7 | $0.90 | n/a | n/a | n/a | n/a |
 | LCTX | ALERT | 7 | $0.82 | 2.4% | n/a | n/a | n/a |
 | TXO | ALERT | 7 | $11.62 | 5.7% | 13.1% | 3.1% | n/a |
-| GLBS | ALERT | 7 | $2.66 | n/a | n/a | n/a | n/a |
+| GLBS | ALERT | 7 | $2.66 | 26.5% | n/a | n/a | n/a |
 | BRTMU | ALERT | 7 | $9.96 | -0.2% | 2.1% | n/a | n/a |
 | SEVN | ALERT | 7 | $6.59 | n/a | n/a | n/a | n/a |
 | FLSC | ALERT | 7 | $10.49 | 0.4% | n/a | n/a | n/a |
@@ -216,7 +221,8 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | NPB | ALERT | 7 | $16.86 | -9.9% | -6.0% | n/a | n/a |
 | DTI | ALERT | 7 | $1.48 | 18.4% | n/a | n/a | n/a |
 | SCQCU | ALERT | 7 | $9.99 | 6.1% | n/a | n/a | n/a |
-| CGON | ALERT | 7 | $73.73 | -4.7% | -9.2% | n/a | n/a |
+| CLDI | ALERT | 7 | n/a | n/a | n/a | n/a | n/a |
+| CGON | ALERT | 7 | $73.73 | -4.7% | -9.2% | 1.6% | n/a |
 | CNXU | ALERT | 7 | $3.29 | -23.5% | n/a | n/a | n/a |
 | TPST | ALERT | 7 | $0.30 | n/a | n/a | n/a | n/a |
 | MNR | ALERT | 7 | $10.70 | -2.4% | -27.6% | n/a | n/a |
@@ -225,7 +231,8 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | RCT | ALERT | 7 | $6.20 | -70.3% | n/a | n/a | n/a |
 | ONMD | ALERT | 7 | $4.71 | 15.4% | n/a | n/a | n/a |
 | BLSM | ALERT | 7 | $15.99 | 39.0% | -7.2% | n/a | n/a |
-| QTRX | ALERT | 7 | $1.88 | n/a | n/a | n/a | n/a |
+| MITT | ALERT | 7 | $4.12 | n/a | n/a | n/a | n/a |
+| QTRX | ALERT | 7 | $1.88 | 29.5% | n/a | n/a | n/a |
 | LFTO | ALERT | 7 | $24.72 | -3.9% | -30.4% | 0.2% | n/a |
 | LFTO | ALERT | 7 | $24.72 | -3.9% | -30.4% | 0.2% | n/a |
 | BOC | ALERT | 7 | $12.59 | 10.4% | 9.4% | 12.0% | n/a |
@@ -241,6 +248,7 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | GWRS | ALERT | 7 | $6.45 | 0.8% | n/a | n/a | n/a |
 | GLOO | ALERT | 7 | $3.33 | 12.1% | -32.5% | n/a | n/a |
 | AAT | ALERT | 7 | $22.02 | -4.6% | 2.3% | n/a | n/a |
+| CLDI | ALERT | 7 | n/a | n/a | n/a | n/a | n/a |
 | PLBY | ALERT | 7 | $1.29 | -46.1% | n/a | n/a | n/a |
 | CAPS | ALERT | 7 | $6.90 | -20.7% | -66.3% | n/a | n/a |
 | NTHI | ALERT | 7 | $2.99 | -11.2% | 6.8% | n/a | n/a |
@@ -249,7 +257,7 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | SCQCU | ALERT | 7 | $9.98 | 5.5% | n/a | n/a | n/a |
 | ONEW | ALERT | 7 | $7.70 | n/a | n/a | n/a | n/a |
 | NTHI | ALERT | 7 | $1.99 | n/a | n/a | n/a | n/a |
-| SCM | ALERT | 7 | $6.10 | n/a | n/a | n/a | n/a |
+| SCM | ALERT | 7 | $6.10 | -1.4% | n/a | n/a | n/a |
 | PRQR | ALERT | 7 | $1.88 | 18.8% | -33.0% | n/a | n/a |
 | NSLR | ALERT | 7 | $10.26 | -23.4% | -44.9% | n/a | n/a |
 | CDZI | ALERT | 7 | $4.38 | -9.9% | -9.8% | -24.7% | n/a |
@@ -282,9 +290,9 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | CXIIU | ALERT | 7 | $10.10 | -5.6% | 3.5% | -4.0% | n/a |
 | PAL | ALERT | 7 | $5.89 | -14.4% | -53.4% | n/a | n/a |
 | ARTV | ALERT | 7 | $10.10 | 9.2% | -61.4% | n/a | n/a |
-| INR | ALERT | 7 | $12.53 | 15.2% | n/a | n/a | n/a |
+| INR | ALERT | 7 | $12.53 | 15.2% | -8.4% | n/a | n/a |
 | ZONE | ALERT | 7 | $6.90 | -45.8% | n/a | n/a | n/a |
-| GME | ALERT | 7 | $23.76 | 0.3% | n/a | n/a | n/a |
+| GME | ALERT | 7 | $23.76 | 0.3% | -6.5% | n/a | n/a |
 | ENHA | ALERT | 7 | $15.80 | -9.1% | -53.8% | n/a | n/a |
 | FLOC | ALERT | 7 | $20.76 | 12.4% | n/a | n/a | n/a |
 | ENHA | ALERT | 7 | $16.20 | -25.2% | -56.6% | n/a | n/a |
@@ -316,19 +324,19 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | FUN | ALERT | 7 | $12.10 | n/a | n/a | n/a | n/a |
 | CDNL | ALERT | 7 | $39.23 | -14.9% | -80.5% | n/a | n/a |
 | CDNL | ALERT | 7 | $39.23 | -14.9% | -80.5% | n/a | n/a |
-| COHR | ALERT | 7 | $196.19 | n/a | n/a | n/a | n/a |
+| COHR | ALERT | 7 | $196.19 | 25.1% | n/a | n/a | n/a |
 | VFLEX | WATCH | 6 | $26.66 | -2.2% | -1.3% | n/a | n/a |
 | EWSB | WATCH | 6 | $9.95 | -0.4% | -2.7% | n/a | n/a |
 | EWSB | WATCH | 6 | $10.95 | -8.9% | -10.9% | n/a | n/a |
 | PRTS | WATCH | 6 | $10.00 | -16.0% | -31.7% | n/a | n/a |
 | PRTS | WATCH | 6 | $10.00 | -16.0% | -31.7% | n/a | n/a |
-| FUND | WATCH | 6 | $8.57 | 6.2% | 0.8% | n/a | n/a |
+| FUND | WATCH | 6 | $8.57 | 6.2% | 0.8% | 3.1% | n/a |
 | TVA | WATCH | 6 | $10.48 | 0.3% | -3.4% | 3.4% | n/a |
 | MKTW | WATCH | 6 | $16.84 | -3.2% | 7.6% | 27.8% | n/a |
 | LEEEF | WATCH | 6 | $0.17 | 18.0% | 9.2% | -19.7% | n/a |
 | GLBS | WATCH | 6 | $2.73 | 32.8% | 20.4% | n/a | n/a |
 | ELUT | WATCH | 6 | $1.03 | n/a | n/a | n/a | n/a |
-| AFCG | WATCH | 6 | $3.57 | n/a | n/a | n/a | n/a |
+| AFCG | WATCH | 6 | $3.57 | -4.8% | n/a | n/a | n/a |
 | CLPR | WATCH | 6 | $3.06 | 3.4% | n/a | n/a | n/a |
 | AFCG | WATCH | 6 | $3.30 | 4.8% | n/a | n/a | n/a |
 | AFCG | WATCH | 6 | $3.60 | -15.5% | n/a | n/a | n/a |
@@ -341,8 +349,8 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | SUNS | WATCH | 6 | $7.33 | -1.3% | -4.7% | n/a | n/a |
 | KBDC | WATCH | 6 | $12.56 | 3.5% | n/a | n/a | n/a |
 | AFCG | WATCH | 6 | $3.42 | 2.4% | -5.7% | n/a | n/a |
-| SUNS | WATCH | 6 | $6.57 | n/a | n/a | n/a | n/a |
-| AOMR | WATCH | 6 | $6.92 | -2.8% | n/a | n/a | n/a |
+| SUNS | WATCH | 6 | $6.57 | -1.9% | n/a | n/a | n/a |
+| AOMR | WATCH | 6 | $6.92 | -2.8% | -24.9% | n/a | n/a |
 | BOC | WATCH | 6 | $13.64 | 12.3% | -0.1% | 8.3% | n/a |
 | LILA | WATCH | 6 | $7.35 | 11.7% | 6.6% | n/a | n/a |
 | FSBC | WATCH | 6 | $46.30 | -6.4% | -8.8% | n/a | n/a |
@@ -456,9 +464,10 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | TXO | WATCH | 5 | $11.44 | 13.1% | 10.5% | 9.2% | n/a |
 | NPB | WATCH | 5 | $15.76 | -0.1% | n/a | n/a | n/a |
 | CXM | WATCH | 5 | $5.85 | 20.2% | n/a | n/a | n/a |
-| CLW | WATCH | 5 | $16.76 | n/a | n/a | n/a | n/a |
+| CLW | WATCH | 5 | $16.76 | 4.8% | n/a | n/a | n/a |
 | TNC | WATCH | 5 | $67.06 | 4.2% | 15.3% | n/a | n/a |
 | EQBK | WATCH | 5 | $41.50 | n/a | n/a | n/a | n/a |
+| BPRE | WATCH | 5 | $11.76 | n/a | n/a | n/a | n/a |
 | ASR | WATCH | 5 | $259.54 | 4.2% | n/a | n/a | n/a |
 | UFCS | WATCH | 5 | $48.67 | 4.4% | n/a | n/a | n/a |
 | CECO | WATCH | 5 | $79.47 | 1.7% | -12.5% | -33.6% | n/a |
@@ -483,6 +492,7 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | TEAM | WATCH | 5 | $142.33 | n/a | n/a | n/a | n/a |
 | CVS | WATCH | 5 | $83.85 | 1.8% | n/a | n/a | n/a |
 | TEAM | WATCH | 5 | $152.29 | -10.6% | n/a | n/a | n/a |
+| TEAM | WATCH | 5 | $127.47 | n/a | n/a | n/a | n/a |
 | CVNA | WATCH | 5 | $63.72 | 22.8% | n/a | n/a | n/a |
 | TEAM | WATCH | 5 | $127.43 | n/a | n/a | n/a | n/a |
 | ADBE | WATCH | 5 | $202.73 | 15.9% | 12.4% | -0.2% | n/a |
@@ -492,7 +502,7 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | FCBM | WATCH | 4 | $12.58 | 1.0% | -2.8% | -1.6% | n/a |
 | PHK | WATCH | 4 | $4.04 | 3.9% | n/a | n/a | n/a |
 | NGL | WATCH | 4 | $17.20 | -13.1% | -15.9% | n/a | n/a |
-| BSM | WATCH | 4 | $13.48 | n/a | n/a | n/a | n/a |
+| BSM | WATCH | 4 | $13.48 | -4.6% | n/a | n/a | n/a |
 | OBIO | WATCH | 4 | $5.70 | 39.2% | n/a | n/a | n/a |
 | OBIO | WATCH | 4 | $5.70 | 39.2% | n/a | n/a | n/a |
 | FCBM | WATCH | 4 | $12.58 | 1.0% | -2.8% | -1.6% | n/a |
