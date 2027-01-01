@@ -1,9 +1,9 @@
 # Daily Insider Signal Digest
 
 - Lookback hours: 96
-- Form 4/4-A filings discovered: 237
-- Raw P/A transactions parsed: 52
-- Alert candidates: 3
+- Form 4/4-A filings discovered: 238
+- Raw P/A transactions parsed: 54
+- Alert candidates: 4
 - Watch candidates: 0
 - Archived candidates: 0
 
@@ -11,6 +11,7 @@
 
 | Tier | Ticker | Company | Score | Value | Value/ADV60 | Premium | Drawdown |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| ALERT | VRNO | Verano Holdings Corp. | 9 | $1,285,000 | 198.2% | 0.2% | -74.3% |
-| ALERT | FUND | SPROTT FOCUS TRUST INC. | 8 | $4,653,514 | 1970.6% | 0.9% | -12.3% |
-| ALERT | KYMR | Kymera Therapeutics, Inc. | 8 | $17,593,255 | 7.7% | -0.2% | -15.0% |
+| ALERT | NESR | National Energy Services Reunited Corp. | 10 | $10,126,325 | 23.3% | -1.9% | -41.3% |
+| ALERT | BPRE | Bluerock Private Real Estate Fund | 9 | $2,280,051 | 19.5% | -2.0% | -29.9% |
+| ALERT | BBTX | Bambusa Therapeutics, Inc. | 8 | $1,862,337 | 34.9% | -5.5% | -29.5% |
+| ALERT | CRVO | CervoMed Inc. | 7 | $116,768 | 11.6% | 3.3% | -80.1% |
