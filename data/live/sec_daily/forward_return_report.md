@@ -1,6 +1,6 @@
 # Forward Return Audit
 
-Created at: `2027-01-01T03:55:27.525024+00:00`
+Created at: `2027-01-02T03:37:47.526208+00:00`
 
 Returns use free Yahoo adjusted closes and are for monitoring, not production-grade attribution.
 
@@ -191,13 +191,13 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | JUSH | ALERT | 7 | $0.25 | n/a | n/a | n/a | n/a |
 | GWRS | ALERT | 7 | $8.76 | -6.3% | -20.9% | n/a | n/a |
 | ONMD | ALERT | 7 | $6.25 | 10.7% | -28.3% | n/a | n/a |
-| LOGC | ALERT | 7 | $15.50 | -0.1% | -2.5% | 1.6% | n/a |
+| LOGC | ALERT | 7 | $14.55 | -0.1% | -2.5% | 1.6% | n/a |
 | AFCG | ALERT | 7 | $3.37 | 0.7% | 5.5% | n/a | n/a |
 | NGL | ALERT | 7 | $17.20 | -13.1% | -15.9% | n/a | n/a |
 | TPVG | ALERT | 7 | $4.52 | -11.2% | -23.4% | n/a | n/a |
 | MKTW | ALERT | 7 | $16.05 | -1.1% | 8.0% | 32.9% | n/a |
 | NXGL | ALERT | 7 | $3.93 | -21.7% | n/a | n/a | n/a |
-| LOGC | ALERT | 7 | $15.50 | 1.8% | -2.2% | 4.8% | n/a |
+| LOGC | ALERT | 7 | $14.55 | 1.8% | -2.2% | 4.8% | n/a |
 | ELOG | ALERT | 7 | $0.51 | 111.1% | 454.6% | n/a | n/a |
 | JUSH | ALERT | 7 | $0.22 | n/a | n/a | n/a | n/a |
 | BWMX | ALERT | 7 | $15.65 | -0.4% | -0.5% | n/a | n/a |
@@ -354,7 +354,7 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | DGAC | WATCH | 6 | $9.96 | 0.9% | 0.7% | n/a | n/a |
 | VIDA | WATCH | 6 | $2.29 | 82.7% | 0.5% | -71.7% | n/a |
 | BWMX | WATCH | 6 | $15.65 | -0.4% | -0.5% | n/a | n/a |
-| LOGC | WATCH | 6 | $15.50 | n/a | n/a | n/a | n/a |
+| LOGC | WATCH | 6 | $14.55 | n/a | n/a | n/a | n/a |
 | SUNS | WATCH | 6 | $7.21 | -1.3% | -4.7% | n/a | n/a |
 | KBDC | WATCH | 6 | $12.14 | 3.5% | 0.3% | n/a | n/a |
 | AFCG | WATCH | 6 | $3.35 | 2.4% | -5.7% | n/a | n/a |
@@ -453,7 +453,7 @@ Returns use free Yahoo adjusted closes and are for monitoring, not production-gr
 | BWMX | WATCH | 5 | $15.65 | -0.4% | -0.5% | n/a | n/a |
 | HNVR | WATCH | 5 | $26.19 | 2.6% | -10.5% | n/a | n/a |
 | RBKB | WATCH | 5 | $12.35 | 1.0% | -1.5% | n/a | n/a |
-| LOGC | WATCH | 5 | $15.50 | -4.3% | -5.9% | 0.1% | n/a |
+| LOGC | WATCH | 5 | $14.55 | -4.3% | -5.9% | 0.1% | n/a |
 | REFI | WATCH | 5 | $9.59 | 4.4% | -8.9% | n/a | n/a |
 | TIPT | WATCH | 5 | $16.37 | 11.5% | n/a | n/a | n/a |
 | XRN | WATCH | 5 | $36.20 | 0.2% | -25.1% | n/a | n/a |

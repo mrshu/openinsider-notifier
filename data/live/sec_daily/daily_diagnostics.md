@@ -1,6 +1,6 @@
 # Daily SEC Insider Signal Scan
 
-Created at: `2027-01-01T03:54:27.342026+00:00`
+Created at: `2027-01-02T03:35:53.888052+00:00`
 - Lookback hours: 96
 - Form 4/4-A filings discovered: 238
 - Raw P/A transactions parsed: 54
@@ -9,7 +9,7 @@ Created at: `2027-01-01T03:54:27.342026+00:00`
 - Monitor episodes: 4
 - ALERT-tier episodes: 4
 - WATCH-tier episodes: 0
-- New ALERT/WATCH notifications: 4
+- New ALERT/WATCH notifications: 0
 - Historical eligible purchases: 1516
 - Historical candidates: 818
 - Historical candidate episodes: 533
